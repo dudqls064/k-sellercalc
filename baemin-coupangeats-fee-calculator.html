@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배달의민족 수수료 계산기·쿠팡이츠 수수료 계산기: 매출 구간별 중개료와 배달비, 예상 입금액</title>
+<meta name="description" content="배달의민족과 쿠팡이츠 상생 요금제의 네 매출 구간에 맞춰 중개 이용료, 사장님 부담 배달비, 결제수수료, 부가세를 계산합니다. 주문 한 건에서 빠지는 금액과 예상 입금액을 범위로 보여 주며 포장 주문도 따로 계산할 수 있습니다.">
+<link rel="canonical" href="https://dudqls064.github.io/k-sellercalc/baemin-coupangeats-fee-calculator">
+<meta property="og:url" content="https://dudqls064.github.io/k-sellercalc/baemin-coupangeats-fee-calculator">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="배달의민족 수수료 계산기·쿠팡이츠 수수료 계산기: 매출 구간별 중개료와 배달비, 예상 입금액">
+<meta property="og:description" content="배달의민족과 쿠팡이츠 상생 요금제의 네 매출 구간에 맞춰 중개 이용료, 사장님 부담 배달비, 결제수수료, 부가세를 계산합니다. 주문 한 건에서 빠지는 금액과 예상 입금액을 범위로 보여 주며 포장 주문도 따로 계산할 수 있습니다.">
+<meta property="og:site_name" content="셀러계산기">
+<meta property="og:image" content="https://dudqls064.github.io/k-sellercalc/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "매출 구간은 어떻게 정해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "쿠팡이츠는 해당 월의 전체 매출을 기준으로 스토어의 실질 적용 구간을 산정한다고 안내합니다. 배달의민족에서 내 구간은 배민셀프서비스의 사업자 정보에서 볼 수 있습니다."}}, {"@type": "Question", "name": "고객이 낸 배달비는 매출인가요?", "acceptedAnswer": {"@type": "Answer", "text": "쿠팡이츠 정책에는 고객 부담 배달비가 사장님 매출에 포함되지 않는다고 적혀 있습니다."}}, {"@type": "Question", "name": "결제수수료를 낮출 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "기본은 주문금액의 3%이지만 영세·중소 가맹점에는 우대율이 적용됩니다. 배민 결제정산이용료는 가장 낮은 등급이 1.4%입니다. 내 가맹점 등급을 확인한 뒤 계산기의 요율을 바꿔 보세요."}}, {"@type": "Question", "name": "배달비가 범위로 나오는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "지역에 따라 사장님 부담 배달비가 다르기 때문입니다. 지역별 할인 프로모션이 더해질 수도 있어 정산서에 찍힌 금액이 가장 정확합니다."}}, {"@type": "Question", "name": "배민 가게배달도 이 계산기로 볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "배달의민족과 포장을 고르세요. 가게배달의 중개 이용료도 픽업과 같은 6.8%입니다. 결과에는 가게가 쓴 배달비가 들어 있지 않으니 그 금액을 따로 빼야 합니다."}}, {"@type": "Question", "name": "요기요는 왜 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "공식 공개 페이지에서 현재 요율을 확인하지 못했습니다. 확인하기 전에는 계산기를 만들지 않습니다."}}]}</script>
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap"><a class="brand" href="./">셀러계산기</a><nav aria-label="주요 메뉴"><a href="coupang-fee-calculator">쿠팡</a><a href="smartstore-fee-calculator">스마트스토어</a><a href="fee-comparison">수수료 비교</a><a href="vat-simplified-calculator">부가세</a><a href="seller-tax-guide">세금</a></nav></div></header>
+<main id="main"><div class="wrap">
+<h1>배달의민족·쿠팡이츠 수수료 계산기</h1>
+<p class="lead">1구간 가게가 20,000원짜리 배달 주문을 받으면 중개 이용료 1,560원에 배달비, 결제수수료, 부가세까지 모두 5,016원~6,116원이 빠집니다. 주문금액의 25.1%~30.6%입니다.</p>
+<p class="source">기준 확인일 <time datetime="2026-12-25">2026-12-25</time> · 출처: <a href="https://ceo.baemin.com/guide/12699" rel="noopener">배민배달 요금 안내</a> · <a href="https://ceo.baemin.com/guide/G52001" rel="noopener">배민 가게배달 요금 안내</a> · <a href="https://ceo.baemin.com/guide/2991" rel="noopener">배민 픽업 요금 안내</a> · <a href="https://partners.coupangeats.com/wp-content/uploads/2026/02/250401_%EC%8B%9C%ED%96%89%EC%BF%A0%ED%8C%A1%EC%9D%B4%EC%B8%A0-%EC%82%AC%EC%9E%A5%EB%8B%98-%EC%9A%94%EA%B8%88%EC%A0%9C-%EC%A0%95%EC%B1%85.pdf" rel="noopener">쿠팡이츠 사장님 요금제 정책(PDF)</a></p>
+<p class="source notice">2026년 공개 요율 기준 참고용 · 실제 정산은 각 플랫폼 정산서 확인 필요</p>
+<div class="calc">
+<form id="calc-form" class="form" novalidate hidden>
+<fieldset class="field" id="wrap-app"><legend>배달앱</legend><div class="opts"><label><input type="radio" name="app" value="baemin" checked>배달의민족</label><label><input type="radio" name="app" value="coupangeats">쿠팡이츠</label></div></fieldset><fieldset class="field" id="wrap-mode"><legend>주문 방식</legend><div class="opts"><label><input type="radio" name="mode" value="delivery" checked>배달</label><label><input type="radio" name="mode" value="pickup">포장</label></div></fieldset><div class="field" id="wrap-tier"><label for="f-tier">가게 매출 구간</label><select id="f-tier" name="tier"><option value="t1" selected>1구간: 상위 35% 이내 (중개 7.8%)</option><option value="t2">2구간: 35% 초과~50% (중개 6.8%)</option><option value="t3">3구간: 50% 초과~80% (중개 6.8%)</option><option value="t4">4구간: 80% 초과~100% (중개 2%)</option></select></div><div class="field"><label for="f-price">주문금액</label><div class="money"><input type="text" inputmode="numeric" autocomplete="off" id="f-price" name="price" value="20,000" data-money data-label="주문금액" required aria-describedby=h-price><span aria-hidden="true">원</span></div><small id="h-price">할인 전 메뉴 금액</small></div><div class="field"><label for="f-payRate">결제수수료율 (%)</label><input type="number" id="f-payRate" name="payRate" min="0" max="100" step="0.01" value="3" data-rate data-label="결제수수료율" aria-describedby="h-payRate"><small id="h-payRate">배민 결제정산이용료는 가맹점 등급에 따라 1.4~3%입니다. 정산서의 요율로 바꾸세요</small></div>
+</form>
+<section id="calc-result" class="result" aria-labelledby="result-title" hidden>
+<h2 id="result-title">계산 결과</h2>
+<dl class="slip" data-slip></dl>
+<p class="say" data-say aria-live="polite"></p>
+<ul class="notes" data-notes></ul>
+<button type="button" class="btn" data-copy>결과 복사</button>
+</section>
+</div>
+<noscript><p>계산기는 자바스크립트를 켜야 작동합니다. 아래 요율표와 계산 예시는 그대로 볼 수 있습니다.</p></noscript>
+<section class="read"><h2>상생 요금제 네 구간</h2><p>배달의민족과 쿠팡이츠는 같은 상생협의체 합의에 따라 매출 구간별 요율과 배달비가 같습니다. 배민에 새로 입점한 가게에는 1구간 요율 7.8%가 적용됩니다. 모든 금액은 부가세 별도입니다.</p><div class="scroll" tabindex="0" role="region" aria-label="배달 주문 요금 (부가세 별도)"><table><caption>배달 주문 요금 (부가세 별도)</caption><thead><tr><th scope="col">구간</th><th scope="col">매출 규모</th><th scope="col" class=num>중개 이용료</th><th scope="col" class=num>사장님 부담 배달비</th></tr></thead><tbody><tr><th scope="row">1구간</th><td>상위 35% 이내</td><td class=num>7.8%</td><td class=num>2,400원~3,400원</td></tr><tr><th scope="row">2구간</th><td>35% 초과~50%</td><td class=num>6.8%</td><td class=num>2,100원~3,100원</td></tr><tr><th scope="row">3구간</th><td>50% 초과~80%</td><td class=num>6.8%</td><td class=num>1,900원~2,900원</td></tr><tr><th scope="row">4구간</th><td>80% 초과~100%</td><td class=num>2%</td><td class=num>1,900원~2,900원</td></tr></tbody></table></div><h2>포장과 가게배달은 앱마다 다르다</h2><div class="scroll" tabindex="0" role="region" aria-label="포장·가게배달 중개 이용료 (부가세 별도)"><table><caption>포장·가게배달 중개 이용료 (부가세 별도)</caption><thead><tr><th scope="col">주문 방식</th><th scope="col" class=num>요율</th><th scope="col">참고</th></tr></thead><tbody><tr><th scope="row">배민 픽업(포장)</th><td class=num>6.8%</td><td>배달비 없음</td></tr><tr><th scope="row">배민 가게배달</th><td class=num>6.8%</td><td>배달비는 가게가 직접 부담</td></tr><tr><th scope="row">쿠팡이츠 포장</th><td class=num>0%</td><td>0원 프로모션, 종료 시 사전 안내</td></tr></tbody></table></div><p>포장에는 사장님 부담 배달비가 없지만 결제수수료는 그대로 있습니다. 쿠팡이츠 포장으로 20,000원을 받아도 결제수수료와 부가세 660원은 빠집니다.</p><h2>주문금액이 작을수록 부담이 큰 구조</h2><p>중개 이용료는 금액에 비례하지만 배달비는 한 건마다 정해집니다. 같은 1구간에서 12,000원 주문은 33.9%~43.1%가 빠져 20,000원 주문보다 비율이 높습니다. 최소 주문금액을 정할 때 이 차이를 함께 보세요.</p></section>
+<section class="read"><h2>계산 예시</h2><h3>1구간 배달 20,000원</h3><p>중개 이용료 1,560원과 결제수수료 600원에 배달비 2,400원~3,400원을 더하고 부가세를 붙입니다. 가게에 들어올 돈은 13,884원~14,984원입니다. 재료비와 포장 용기값은 이 금액에서 나갑니다.</p><h3>4구간 배달 20,000원</h3><p>중개 이용료가 2%인 400원으로 줄고 배달비는 1,900원부터 시작합니다. 전체 공제액은 3,190원~4,290원이라, 배달비가 가장 낮을 때 1구간보다 1,826원 적습니다.</p></section>
+<section class="read"><h2>자주 하는 실수</h2><h3>중개 이용료만 수수료로 보기</h3><p>1구간의 7.8%는 전체 부담 가운데 일부입니다. 배달비와 결제수수료, 부가세를 더한 비율로 메뉴 가격을 정해야 합니다.</p><h3>첫 정산액으로 구간 판단하기</h3><p>쿠팡이츠 정책에서는 먼저 1구간 요금으로 정산하고, 월 마감 뒤 실제 구간과의 차액을 환급합니다. 월중 정산액만 보면 부담이 더 커 보일 수 있습니다.</p><h3>가게가 부담한 할인을 빼먹기</h3><p>쿠팡이츠의 주문금액은 할인 전 판매가 기준입니다. 가게 부담 쿠폰을 쓰면 예상 입금액에서 할인액을 한 번 더 빼야 합니다.</p></section>
+<section><h2>자주 묻는 질문</h2><details><summary>매출 구간은 어떻게 정해지나요?</summary><p>쿠팡이츠는 해당 월의 전체 매출을 기준으로 스토어의 실질 적용 구간을 산정한다고 안내합니다. 배달의민족에서 내 구간은 배민셀프서비스의 사업자 정보에서 볼 수 있습니다.</p></details><details><summary>고객이 낸 배달비는 매출인가요?</summary><p>쿠팡이츠 정책에는 고객 부담 배달비가 사장님 매출에 포함되지 않는다고 적혀 있습니다.</p></details><details><summary>결제수수료를 낮출 수 있나요?</summary><p>기본은 주문금액의 3%이지만 영세·중소 가맹점에는 우대율이 적용됩니다. 배민 결제정산이용료는 가장 낮은 등급이 1.4%입니다. 내 가맹점 등급을 확인한 뒤 계산기의 요율을 바꿔 보세요.</p></details><details><summary>배달비가 범위로 나오는 이유는 무엇인가요?</summary><p>지역에 따라 사장님 부담 배달비가 다르기 때문입니다. 지역별 할인 프로모션이 더해질 수도 있어 정산서에 찍힌 금액이 가장 정확합니다.</p></details><details><summary>배민 가게배달도 이 계산기로 볼 수 있나요?</summary><p>배달의민족과 포장을 고르세요. 가게배달의 중개 이용료도 픽업과 같은 6.8%입니다. 결과에는 가게가 쓴 배달비가 들어 있지 않으니 그 금액을 따로 빼야 합니다.</p></details><details><summary>요기요는 왜 없나요?</summary><p>공식 공개 페이지에서 현재 요율을 확인하지 못했습니다. 확인하기 전에는 계산기를 만들지 않습니다.</p></details></section>
+<section><h2>함께 보면 좋은 계산기</h2><ul class="links"><li><a href="fee-comparison"><b>플랫폼 수수료 비교</b><span>같은 가격의 상품을 일곱 곳에서 팔 때 정산액을 한 표에 놓았습니다.</span></a></li><li><a href="vat-simplified-calculator"><b>간이과세자 부가세</b><span>업종별 부가가치율로 납부세액을 구하고 면제 기준에 드는지 알려 줍니다.</span></a></li><li><a href="income-tax-calculator"><b>종합소득세</b><span>과세표준에 맞는 세율과 누진공제를 찾아 지방소득세까지 더합니다.</span></a></li></ul></section>
+<p class="disclaimer">이 계산은 참고용 예상 금액입니다. 실제 정산·신고 금액은 각 플랫폼 정산 화면과 세무사·홈택스에서 확인하세요.</p>
+</div></main>
+<footer><div class="wrap"><nav aria-label="사이트 정보"><a href="./">전체 계산기</a><a href="about">사이트 소개</a><a href="privacy-policy">개인정보처리방침</a><a href="terms">이용약관</a><a href="contact">문의</a></nav>
+<p>요율 확인일 2026-12-25. 플랫폼 공식 서비스가 아닙니다.</p></div></footer>
+<script src="assets/fees-kr-2026.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/baemin.js"></script>
+<script>SC.mount('delivery', SC.deliveryToggle);</script>
+</body>
+</html>

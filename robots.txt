@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dudqls064.github.io/k-sellercalc/sitemap.xml
